@@ -12,8 +12,11 @@ jobs:
       - name: Setup msbuild
         uses: microsoft/setup-msbuild@v2
 
-      - name: Build C# SDK
+      - name: Build C# SDK (x64)
         run: msbuild.exe C#\SDK-CS.sln -t:rebuild -p:Configuration=Release -p:Platform=x64
+
+      - name: Build C# SDK (x86)
+        run: msbuild.exe C#\SDK-CS.sln -t:rebuild -p:Configuration=Release -p:Platform=x86
 
       - name: Build C++ SDK (x64)
         run: msbuild.exe C++\SDK-CPP.sln -t:rebuild  -p:Configuration=Release -p:Platform=x64

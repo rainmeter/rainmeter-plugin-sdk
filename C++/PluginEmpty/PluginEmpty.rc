@@ -8,6 +8,7 @@
 //
 
 VS_VERSION_INFO VERSIONINFO
+ // Set the plugin version here and in the FileVersion string below.
  FILEVERSION 1,0,0,0
  PRODUCTVERSION 3,0,2,2161
  FILEFLAGSMASK 0x17L
@@ -24,8 +25,9 @@ BEGIN
     BEGIN
         BLOCK "040904E4"
         BEGIN
+            // Set your plugin version and copyright here.
             VALUE "FileVersion", "1.0.0.0"
-            VALUE "LegalCopyright", "© 2017 - YOUR NAME"
+            VALUE "LegalCopyright", "© 2026 - YOUR NAME"
 
             // Don't change the entries below!
             VALUE "ProductName", "Rainmeter"
